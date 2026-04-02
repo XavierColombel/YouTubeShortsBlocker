@@ -28,12 +28,12 @@ Les Shorts, c'est un piège à dopamine. Tu ouvres YouTube pour regarder un tuto
 
 1. **Télécharge** ce repo (bouton vert `Code` → `Download ZIP`) ou clone-le :
    ```sh
-   git clone https://github.com/XavierColombel/YoutubeShorts.git
+   git clone https://github.com/XavierColombel/YouTubeShortsBlocker.git
    ```
 2. Ouvre **Chrome** et va sur `chrome://extensions`
 3. Active le **Mode développeur** (en haut à droite)
 4. Clique sur **Charger l'extension non empaquetée**
-5. Sélectionne le dossier `YoutubeShorts`
+5. Sélectionne le dossier `YouTubeShortsBlocker`
 6. Ouvre YouTube. **Respire.** Les Shorts ont disparu.
 
 ### Comment ça marche
@@ -66,12 +66,12 @@ Shorts are a dopamine trap. You open YouTube to watch a tutorial, and 45 minutes
 
 1. **Download** this repo (green `Code` button → `Download ZIP`) or clone it:
    ```sh
-   git clone https://github.com/XavierColombel/YoutubeShorts.git
+   git clone https://github.com/XavierColombel/YouTubeShortsBlocker.git
    ```
 2. Open **Chrome** and go to `chrome://extensions`
 3. Enable **Developer mode** (top right)
 4. Click **Load unpacked**
-5. Select the `YoutubeShorts` folder
+5. Select the `YouTubeShortsBlocker` folder
 6. Open YouTube. **Breathe.** Shorts are gone.
 
 ### How it works
@@ -97,6 +97,6 @@ MIT — Do whatever you want with it.
 
 ## 🚀 Le Reacteur
 
-Cette extension a été créée par un alumni du **[Le Reacteur](https://www.lereacteur.io)**, le bootcamp développeur web et mobile basé à Paris. JavaScript, React, React Native, Node.js — 10 semaines pour changer de vie.
+Cette extension a été créée par le CEO de **[Le Reacteur](https://www.lereacteur.io)**, le bootcamp développeur web et mobile basé à Paris. JavaScript, React, React Native, Node.js — 10 semaines pour changer de vie.
 
-*This extension was built by an alumni of **[Le Reacteur](https://www.lereacteur.io)**, the web & mobile developer bootcamp based in Paris. JavaScript, React, React Native, Node.js — 10 weeks to change your life.*
+*This extension was built by the CEO of **[Le Reacteur](https://www.lereacteur.io)**, the web & mobile developer bootcamp based in Paris. JavaScript, React, React Native, Node.js — 10 weeks to change your life.*
