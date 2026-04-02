@@ -28,7 +28,7 @@ Les Shorts, c'est un piège à dopamine. Tu ouvres YouTube pour regarder un tuto
 
 1. **Télécharge** ce repo (bouton vert `Code` → `Download ZIP`) ou clone-le :
    ```sh
-   git clone https://github.com/ton-user/YoutubeShorts.git
+   git clone https://github.com/XavierColombel/YoutubeShorts.git
    ```
 2. Ouvre **Chrome** et va sur `chrome://extensions`
 3. Active le **Mode développeur** (en haut à droite)
@@ -66,7 +66,7 @@ Shorts are a dopamine trap. You open YouTube to watch a tutorial, and 45 minutes
 
 1. **Download** this repo (green `Code` button → `Download ZIP`) or clone it:
    ```sh
-   git clone https://github.com/your-user/YoutubeShorts.git
+   git clone https://github.com/XavierColombel/YoutubeShorts.git
    ```
 2. Open **Chrome** and go to `chrome://extensions`
 3. Enable **Developer mode** (top right)
