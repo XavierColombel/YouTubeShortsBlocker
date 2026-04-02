@@ -1,0 +1,40 @@
+/* Shorts shelf on home page */
+ytd-rich-shelf-renderer[is-shorts],
+ytd-reel-shelf-renderer {
+  display: none !important;
+}
+
+/* Shorts tab on channel pages */
+tp-yt-paper-tab:has(> .tab-content > yt-formatted-string[title="Shorts"]),
+yt-tab-shape[tab-title="Shorts"] {
+  display: none !important;
+}
+
+/* Shorts in sidebar / guide */
+ytd-mini-guide-entry-renderer:has(a[title="Shorts"]),
+ytd-guide-entry-renderer:has(a[title="Shorts"]) {
+  display: none !important;
+}
+
+/* Shorts links in search results and recommendations */
+ytd-video-renderer:has(a[href*="/shorts/"]),
+ytd-grid-video-renderer:has(a[href*="/shorts/"]),
+ytd-compact-video-renderer:has(a[href*="/shorts/"]),
+ytd-rich-item-renderer:has(a[href*="/shorts/"]) {
+  display: none !important;
+}
+
+/* Shorts section header */
+ytd-rich-section-renderer:has(span:is([title="Shorts"], [aria-label="Shorts"])) {
+  display: none !important;
+}
+
+/* Notification menu shorts */
+ytd-notification-renderer:has(a[href*="/shorts/"]) {
+  display: none !important;
+}
+
+/* Shorts pivot bar item (mobile-like top nav) */
+yt-chip-cloud-chip-renderer:has(yt-formatted-string[title="Shorts"]) {
+  display: none !important;
+}
