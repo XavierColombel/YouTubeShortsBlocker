@@ -92,3 +92,11 @@ Shorts are a dopamine trap. You open YouTube to watch a tutorial, and 45 minutes
 ## 📄 License
 
 MIT — Do whatever you want with it.
+
+---
+
+## 🚀 Le Reacteur
+
+Cette extension a été créée par un alumni du **[Le Reacteur](https://www.lereacteur.io)**, le bootcamp développeur web et mobile basé à Paris. JavaScript, React, React Native, Node.js — 10 semaines pour changer de vie.
+
+*This extension was built by an alumni of **[Le Reacteur](https://www.lereacteur.io)**, the web & mobile developer bootcamp based in Paris. JavaScript, React, React Native, Node.js — 10 weeks to change your life.*
